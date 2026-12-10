@@ -9,6 +9,31 @@
 #   { name, role: host | co-host | guest | moderator | panelist, affiliation (as at the event), url (a profile) }
 # image: a photo for the card when there is no video (put it in public/assets/img/talks/)
 
+- title: 'AI-Powered Medical Ultrasound: Looking to the Future'
+  venue: 10th International Conference for Medical and Health Sciences (ICMH 2026), Thimphu, Bhutan
+  date: '2026-11-28'
+  scope: international
+  persona: scientist
+  kind: invited-talk
+  language: en
+  source: 2026-11-28_bhutan-ai-pocus-future
+- title: 'AI-Powered Medical Ultrasound: Looking to the Future'
+  venue: Advanced Echocardiography Course, International Paediatrics Ultrasound Network (IPUN), Thimphu, Bhutan
+  date: '2026-11-28'
+  scope: international
+  persona: scientist
+  kind: invited-talk
+  language: en
+  source: 2026-11-28_ipun-echo-ai-ultrasound-future
+- title: 'AI-Powered Medical Ultrasound: Looking to the Future'
+  venue: Echocardiography Training and Conference, Dhulikhel Hospital, Nepal (online)
+  date: '2026-11-21'
+  scope: national
+  persona: scientist
+  kind: invited-talk
+  language: en
+  review: who invited, exact event name
+  source: 2026-11-21_dhulikhel-ai-ultrasound-future
 - title: 'Making the World''s Healthcare Workforce and Systems AI Native: Reorganizing Work and Responsible Transformation'
   venue: SIMNOVA Nepal 2026 (International Conference on Simulation Education, Healthcare Innovation & Global Collaboration), National Simulation Lab, NAMS, Kathmandu
   date: '2026-10-09'
