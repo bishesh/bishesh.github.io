@@ -4,6 +4,21 @@
 # Media page too, so do not repeat them here.
 # Merged from a web research pass 2026-09-26 (each page fetched, name confirmed). `review:` = unverified; `hidden: true` keeps it off the page.
 
+- title: 'AI across the RMNCAH continuum: pregnancy, childbirth, newborn, child and adolescent'
+  outlet: Beyond the Algorithm podcast (Jhpiego × WHO SEARO)
+  date: '2026-12-12'
+  language: en
+  scope: international
+  kind: podcast
+  persona: scientist
+  url: https://beyondthealgorithmpodcast.substack.com/p/artificial-intelligence-across-the
+  image: /assets/img/media/substack-2026-12-beyond-algorithm.jpg
+  role: guest
+  people:
+    - { name: Dr. Lisa Noguchi, role: host, affiliation: 'Director of Maternal, Newborn and Child Health, Jhpiego', url: 'https://www.linkedin.com/in/lisa-noguchi-phd-cnm-facnm-b134b046' }
+    - { name: Dr. Carol Ajema, role: co-host, affiliation: 'Senior Technical Advisor and Gender Expert, Jhpiego' }
+    - { name: Nick Pearson, role: guest, affiliation: 'Founder and Co-Executive Director, Jacaranda Health, Kenya', url: 'https://www.linkedin.com/in/ngpearson' }
+    - { name: Zubaida Bai, role: guest, affiliation: 'Former President and CEO, Grameen Foundation', url: 'https://www.linkedin.com/in/zubaida-bai' }
 - title: Interview-based article on the RISE-MICCAI keynote
   outlet: MICCAI Morning newsletter, Issue 4, MICCAI 2026, Strasbourg
   date: '2026-09-30'
