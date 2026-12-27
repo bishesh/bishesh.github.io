@@ -765,9 +765,9 @@
   scope: national
   persona: dreamer
   kind: invited-talk
-  url: https://www.hamropatro.com/posts/articles-HamroLekh/articles-HamroLekh-Udaudo-Prawidhima-Nepalko-Bhawishya
+  url: https://bishesh.github.io/blog/seventh-national-science-day/
   language: ne
-  # the link is the speech's text, published by Hamro Patro (also in media.yaml as an op-ed)
+  # the link is the full speech on this site (src/data/speeches/); Hamro Patro's op-ed version is in media.yaml
 - title: 'Computer Vision and Deep Learning: Python Ecosystem'
   venue: Python Users Group, Kathmandu
   date: '2019-09-14'

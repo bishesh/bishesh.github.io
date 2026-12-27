@@ -1,0 +1,16 @@
+---
+// The full 2019 speech, at the address it had on the old site. Text: src/data/speeches/.
+import fs from "node:fs";
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import { md } from "../../lib/site";
+const text = fs.readFileSync(`${process.cwd()}/src/data/speeches/seventh-national-science-day.md`, "utf8");
+const title = 'सातौँ राष्टृय विज्ञान दिवसका दिन "Emerging Technology" मा युवा वैज्ञानिकको तर्फबाट मैले दिएको मन्तव्य';
+---
+<Base title={title} description="Bishesh Khanal's speech on behalf of Nepal's young scientists, National Science Day, September 2019 (in Nepali)." persona="dreamer">
+  <div lang="ne">
+    <PageHero persona="dreamer" eyebrow="National Science Day · September 2019" headline={title} />
+    <article class="container"><div class="prose" set:html={md(text)} /></article>
+  </div>
+  <p class="container"><a href="/talks/">All talks &amp; media</a></p>
+</Base>
